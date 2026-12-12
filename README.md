@@ -48,3 +48,25 @@ print(a ** b) # 1000
 
 سلسلة بايثون من الصفر — درس جديد كل يوم.
 تابعنا: إنستغرام وتيك توك @baraa.webdev — يوتيوب B-VNS
+
+## الدرس 4: النصوص Strings
+
+```python
+name = "براء"
+city = 'Cairo'
+print(name)  # براء
+print(city)  # Cairo
+
+print("Python" + "2026")  # Python2026
+
+age = 18
+print(f"أهلاً {name}، عمرك {age}")  # أهلاً براء، عمرك 18
+print(len(name))  # 4
+```
+
+
+
+
+
+
+
