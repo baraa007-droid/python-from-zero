@@ -76,3 +76,39 @@ print(f"أهلاً {name}، بعد 5 سنين عمرك رح يكون {age + 5}")
 # إذا كتبت: براء ثم 18
 # النتيجة: أهلاً براء، بعد 5 سنين عمرك رح يكون 23
 ```
+
+## الدرس 6: القيم المنطقية bool
+
+```python
+is_student = True
+is_raining = False
+print(is_student)  # True
+print(type(is_student))  # <class 'bool'>
+
+print(5 > 3)    # True — 5 أكبر من 3
+print(5 < 3)    # False — 5 مش أصغر من 3
+print(5 == 5)   # True — يساوي
+print(5 != 3)   # True — لا يساوي
+print(10 >= 10)  # True — أكبر أو يساوي
+print(2 <= 2)   # True — أصغر أو يساوي
+
+x = 5           # خزّن 5 في x
+print(x == 5)   # True — هل x يساوي 5؟
+print(x == 6)   # False
+
+age = 18
+print(age >= 18)  # True — بالغ
+print(age < 18)   # False
+
+name = "براء"
+print(name == "براء")  # True
+print(name == "أحمد")  # False
+
+print(True and False)  # False — لازم الشرطين صح
+print(True or False)   # True — بكفي شرط واحد صح
+print(not True)        # False — العكس
+
+age = 18
+has_ticket = True
+print(age >= 18 and has_ticket)  # True — بقدر يدخل
+```
