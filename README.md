@@ -112,3 +112,36 @@ age = 18
 has_ticket = True
 print(age >= 18 and has_ticket)  # True — بقدر يدخل
 ```
+
+## الدرس 7: مراجعة الأسبوع 1
+
+```python
+# مراجعة: print، المتغيرات، الأرقام، النصوص، input، و bool
+print("أهلا بايثون")
+
+name = "Baraa"
+age = 19
+print(name, age)          # Baraa 19
+
+print(2 + 3 * 4)          # 14، لأن الضرب قبل الجمع
+print(10 % 3)             # 1، باقي القسمة
+print(10 // 3)            # 3، قسمة صحيحة
+print(2 ** 3)             # 8، أس
+
+first = "Baraa"
+print(first + " learns Python")
+print(f"Hello {first}")
+
+print(5 > 3)              # True
+print(5 == 5)             # True
+print(5 != 5)             # False
+
+# التمرين الشامل – حل الأسبوع 1
+name = input("What is your name? ")
+age = int(input("How old are you? "))
+
+print(f"Hello {name}!")
+print("Your age in 10 years:", age + 10)
+print("Older than 18?", age > 18)
+print("Age is even?", age % 2 == 0)
+```
