@@ -145,3 +145,31 @@ print("Your age in 10 years:", age + 10)
 print("Older than 18?", age > 18)
 print("Age is even?", age % 2 == 0)
 ```
+
+
+## الدرس 8: جملة if – الشرط
+
+```python
+x = 10
+if x > 5:
+    print("yes")
+# Output: yes
+
+age = 15
+if age >= 18:
+    print("You are an adult")
+else:
+    print("You are young")
+# Output: You are young
+
+score = 85
+if score >= 90:
+    print("A")
+elif score >= 80:
+    print("B")
+elif score >= 70:
+    print("C")
+else:
+    print("F")
+# Output: B
+```
