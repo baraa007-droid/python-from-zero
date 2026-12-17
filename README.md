@@ -173,3 +173,50 @@ else:
     print("F")
 # Output: B
 ```
+
+
+## الدرس 9: الشروط المتداخلة – if جوا if
+
+```python
+age = 20
+has_id = True
+if age >= 18:
+    if has_id:
+        print("allowed")  # allowed
+
+age = 15
+has_id = True
+if age >= 18:
+    if has_id:
+        print("allowed")
+    else:
+        print("need id")
+else:
+    print("too young")  # too young
+
+age = 20
+has_id = False
+if age >= 18:
+    if has_id:
+        print("allowed")
+    else:
+        print("need id")  # need id
+else:
+    print("too young")
+
+username = "baraa"
+password = "1234"
+if username == "baraa":
+    if password == "1234":
+        print("Welcome!")  # Welcome!
+    else:
+        print("Wrong password")
+else:
+    print("User not found")
+
+# Alternative with and
+age = 20
+has_id = True
+if age >= 18 and has_id:
+    print("allowed")  # allowed
+```
