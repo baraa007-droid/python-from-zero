@@ -220,3 +220,41 @@ has_id = True
 if age >= 18 and has_id:
     print("allowed")  # allowed
 ```
+
+
+## الدرس 10: حلقة for
+
+```python
+for i in range(3):
+    print(i)
+# 0
+# 1
+# 2
+
+print(list(range(3)))   # [0, 1, 2]
+print(list(range(5)))   # [0, 1, 2, 3, 4]
+
+for i in range(1, 6):
+    print(i)
+# 1 2 3 4 5
+
+for i in range(0, 10, 2):
+    print(i)
+# 0 2 4 6 8
+
+for i in range(5, 0, -1):
+    print(i)
+# 5 4 3 2 1
+
+for letter in "abc":
+    print(letter)
+# a
+# b
+# c
+
+for fruit in ["apple", "banana", "cherry"]:
+    print(fruit)
+# apple
+# banana
+# cherry
+```
