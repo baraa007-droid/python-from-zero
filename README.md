@@ -272,3 +272,17 @@ while x < 4:
 - `for` لعدد مرات معروف، و`while` بتكرر طول ما الشرط صحيح.
 - أخطر خطأ: تنسى تحديث المتغير جوا الحلقة فتصير حلقة لانهائية.
 - `break` بتوقف الحلقة فوراً، و`continue` بتتخطى هاي المرة بس.
+
+
+## الدرس 12: القوائم lists
+```python
+fruits = ["apple", "banana", "cherry"]
+print(fruits[0])   # apple
+print(fruits[-1])  # cherry
+print(len(fruits)) # 3
+fruits.append("mango")
+print(fruits)      # ['apple', 'banana', 'cherry', 'mango']
+```
+- القائمة مجموعة عناصر مرتبة بين `[ ]`، والعد ببلش من صفر.
+- `fruits[-1]` هي آخر عنصر، و`len` بتحسب عدد العناصر.
+- للإضافة `append` بالآخر، وللحذف `remove` بالقيمة و`pop` لآخر عنصر.
