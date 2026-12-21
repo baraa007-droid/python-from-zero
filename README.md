@@ -286,3 +286,18 @@ print(fruits)      # ['apple', 'banana', 'cherry', 'mango']
 - القائمة مجموعة عناصر مرتبة بين `[ ]`، والعد ببلش من صفر.
 - `fruits[-1]` هي آخر عنصر، و`len` بتحسب عدد العناصر.
 - للإضافة `append` بالآخر، وللحذف `remove` بالقيمة و`pop` لآخر عنصر.
+
+## الدرس 13: القواميس dicts
+```python
+person = {"name": "Baraa", "age": 18}
+print(person["name"])            # Baraa
+print(person.get("city"))        # None
+print(person.get("city", "Cairo"))  # Cairo
+person["city"] = "Cairo"
+print(person)  # {'name': 'Baraa', 'age': 18, 'city': 'Cairo'}
+print(person.keys())    # dict_keys(['name', 'age', 'city'])
+print(len(person))      # 3
+```
+- القاموس بخزن قيم بمفاتيح مش بأرقام ترتيب.
+- المفتاح النصي لازم يكون بين علامات تنصيص.
+- `get()` هي الطريقة الآمنة: بترجع `None` أو قيمة افتراضية بدل `KeyError`.
