@@ -301,3 +301,36 @@ print(len(person))      # 3
 - القاموس بخزن قيم بمفاتيح مش بأرقام ترتيب.
 - المفتاح النصي لازم يكون بين علامات تنصيص.
 - `get()` هي الطريقة الآمنة: بترجع `None` أو قيمة افتراضية بدل `KeyError`.
+
+## الدرس 14: مراجعة الأسبوع الثاني + مشروع آلة حاسبة
+```python
+def add(a, b):
+    return a + b
+
+def sub(a, b):
+    return a - b
+
+def mul(a, b):
+    return a * b
+
+def div(a, b):
+    if b == 0:
+        return "cannot divide by zero"
+    return a / b
+
+print(add(10, 5))  # 15
+print(sub(10, 5))  # 5
+print(mul(10, 5))  # 50
+print(div(10, 5))  # 2.0
+print(div(10, 0))  # cannot divide by zero
+
+nums = [10, 20, 30]
+for n in nums:
+    if n > 15:
+        print(n)
+# 20
+# 30
+```
+- الشروط للقرارات، والحلقات للتكرار بعدد معروف أو لحد شرط.
+- القائمة بتجيب العنصر برقمه، والقاموس بيجيبه بمفتاحه.
+- المشروع: آلة حاسبة بدوال، و`div` بتحمي من القسمة على صفر.
