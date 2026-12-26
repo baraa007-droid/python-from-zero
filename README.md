@@ -397,3 +397,21 @@ with open("notes.txt", "a") as f:
 - وضع `w` بيكتب من جديد وبيمسح القديم، ووضع `a` بيضيف لآخر الملف بدون مسح، ووضع `r` بيقرأ.
 - `with` بتسكر الملف لحالها لما تخلص، و`write` ما بينزل سطر جديد لحاله — ضيف `\n` بنفسك.
 - مع العربي استخدم `encoding="utf-8"` عشان الحروف تطلع صح.
+
+
+## الدرس 18: معالجة الأخطاء — try/except
+```python
+try:
+    n = int("abc")
+except ValueError:
+    print("not a number")
+
+try:
+    print(10 / 0)
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+print("Program continues")
+```
+- `try/except` بتمسك الخطأ بدل ما يوقع البرنامج، وكل `except` بتمسك نوع خطأ محدد.
+- `else` بتتنفذ بس إذا ما صار خطأ، و`finally` بتتنفذ دايماً.
+- ما تخبي الخطأ بـ `except:` فاضية مع `pass` — حدد النوع ورد برسالة واضحة.
