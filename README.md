@@ -415,3 +415,18 @@ print("Program continues")
 - `try/except` بتمسك الخطأ بدل ما يوقع البرنامج، وكل `except` بتمسك نوع خطأ محدد.
 - `else` بتتنفذ بس إذا ما صار خطأ، و`finally` بتتنفذ دايماً.
 - ما تخبي الخطأ بـ `except:` فاضية مع `pass` — حدد النوع ورد برسالة واضحة.
+
+## الدرس 19: المكتبات — import
+```python
+import math
+print(math.sqrt(16))   # 4.0
+print(math.ceil(4.2))   # 5
+print(math.floor(4.8))  # 4
+print(math.pi)          # 3.141592653589793
+
+import random
+print(random.randint(1, 10))
+```
+- المكتبة كود جاهز بتستورده بسطر `import` وبتستخدم دواله فوراً.
+- لازم تكتب اسم المكتبة قبل الدالة، بنقطة بينهم: `math.sqrt`.
+- إذا نسيت الاستيراد بيطلع `NameError` — الاستيراد أولاً، وبعدين الاستخدام.
