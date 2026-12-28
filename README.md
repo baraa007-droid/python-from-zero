@@ -430,3 +430,20 @@ print(random.randint(1, 10))
 - المكتبة كود جاهز بتستورده بسطر `import` وبتستخدم دواله فوراً.
 - لازم تكتب اسم المكتبة قبل الدالة، بنقطة بينهم: `math.sqrt`.
 - إذا نسيت الاستيراد بيطلع `NameError` — الاستيراد أولاً، وبعدين الاستخدام.
+
+
+## الدرس 20: التاريخ والوقت — datetime
+```python
+import datetime
+
+today = datetime.date.today()
+print(today)
+print(today.strftime("%A"))
+
+d = datetime.date(2026, 12, 28)
+print(d.strftime("%d/%m/%Y"))   # 28/12/2026
+print(d.strftime("%A"))         # Monday
+```
+- مكتبة `datetime` بتجيب التاريخ الحالي وتنسقه زي ما بدك.
+- `date.today()` بترجع التاريخ الحالي، و`strftime("%A")` بترجع اسم يوم الأسبوع.
+- التاريخ بيتبنى بـ `date(سنة، شهر، يوم)` — السنة أول دايماً.
