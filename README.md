@@ -447,3 +447,35 @@ print(d.strftime("%A"))         # Monday
 - مكتبة `datetime` بتجيب التاريخ الحالي وتنسقه زي ما بدك.
 - `date.today()` بترجع التاريخ الحالي، و`strftime("%A")` بترجع اسم يوم الأسبوع.
 - التاريخ بيتبنى بـ `date(سنة، شهر، يوم)` — السنة أول دايماً.
+
+## الدرس 21: مراجعة الأسبوع الثالث + مشروع برنامج مهام
+```python
+tasks = []
+
+def show_tasks():
+    if not tasks:
+        print("No tasks yet")
+    else:
+        for i, t in enumerate(tasks, 1):
+            print(f"{i}. {t}")
+
+def add_task(task):
+    tasks.append(task)
+    print(f"Added: {task}")
+
+def remove_task(task):
+    if task in tasks:
+        tasks.remove(task)
+        print(f"Removed: {task}")
+    else:
+        print("Task not found")
+
+add_task("Learn Python")
+add_task("Solve the exercise")
+show_tasks()
+remove_task("Solve the exercise")
+show_tasks()
+```
+- المشروع بيجمع الدوال والقوائم والملفات ومعالجة الأخطاء.
+- `show_tasks` بتعرض المهام مرقمة بـ `enumerate`.
+- قبل حذف مهمة، تأكد إنها موجودة عشان ما يطلع `ValueError`.
