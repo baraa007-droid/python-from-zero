@@ -479,3 +479,32 @@ show_tasks()
 - المشروع بيجمع الدوال والقوائم والملفات ومعالجة الأخطاء.
 - `show_tasks` بتعرض المهام مرقمة بـ `enumerate`.
 - قبل حذف مهمة، تأكد إنها موجودة عشان ما يطلع `ValueError`.
+
+
+## الدرس 23: الوراثة inheritance
+```python
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def eat(self):
+        print(f"{self.name} is eating")
+
+    def sound(self):
+        print("Animal sound")
+
+class Dog(Animal):
+    def sound(self):
+        print("Woof!")
+
+    def bark(self):
+        print(f"{self.name} says: Woof!")
+
+d = Dog("Rex")
+d.eat()
+d.sound()
+d.bark()
+```
+- الابن بيرث `__init__` و `eat` من الأب بدون تكرار.
+- تعديل دالة موروثة اسمه overriding، زي `sound` عند `Dog`.
+- الابن بيقدر يضيف دوال جديدة، والأب ما بيرث من الابن.
