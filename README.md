@@ -508,3 +508,19 @@ d.bark()
 - الابن بيرث `__init__` و `eat` من الأب بدون تكرار.
 - تعديل دالة موروثة اسمه overriding، زي `sound` عند `Dog`.
 - الابن بيقدر يضيف دوال جديدة، والأب ما بيرث من الابن.
+
+
+## الدرس 24: المكتبات الخارجية و pip
+```python
+# في الطرفية أولاً:
+# pip install requests
+
+import requests
+
+response = requests.get("https://example.com")
+print(response.status_code)  # 200
+print(response.ok)           # True
+```
+- `pip install` بينكتب بالطرفية وبيثبّت المكتبة على جهازك.
+- `import` بينكتب جوا الكود وبيستورد المكتبة بعد ما تكون مثبتة.
+- `status_code` رقم حالة الرد: 200 نجاح، 404 الصفحة مش موجودة.
